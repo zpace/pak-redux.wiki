@@ -11,11 +11,11 @@ You really should mock up your setup before you propose. Back in the day, Steve 
 Marsha Wolf and Eric Hooper are working on a document that will detail what sort of calibration data should be taken. While this does not guarantee success, you have a better chance at optimal reduction if you take:
 
 * dark frames (several every night, maybe even a set both before and after each night)
-** the Bench Spectrograph is quite stable, so you probably will not see much change over the course of a night
+  * the Bench Spectrograph is quite stable, so you probably will not see much change over the course of a night
 * bias frames (one set for your run is probably enough?)
 * dome flats (several every night)
 * sky flats (taken at twilight every night when conditions permit: since the Bench has poor blue throughput, the sky flats help calibrate the blue end better)
-** face toe telescope towards the dark side of the sky
-** use short exposures (~30 sec is probably a good bet) as twilight begins, and inspect them as they finish reading out. If it peaks at about 40k or 50k counts, you're probably good. Keep taking them and upping the exposure time, as twilight fades. You will be up to a minute or so by the end.
+  * face the telescope towards the dark side of the sky
+  * use short exposures (~30 sec is probably a good bet) as twilight begins, and inspect them as they finish reading out. If it peaks at about 40k or 50k counts, you're probably good. Keep taking them and upping the exposure time, as twilight fades. You will be up to a minute or so by the end.
 * arc lamps (a set per night wouldn't hurt)
-** the continuum on the WIYN arc lamps is pretty formidable, so you may have to adjust the exposure time to get the best lines that you can. There may be a general rule for this
+  * the continuum on the WIYN arc lamps is pretty formidable, so you may have to adjust the exposure time to get the best lines that you can. There may be a general rule for this
